@@ -1,8 +1,8 @@
 # news-image-20261205
 
-[![make.fun · news-image-20261205](https://img.shields.io/badge/make.fun-news--image--20261205-111111)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205&utm_content=YMWD-Pixel%2Fnews-image-20261205)
-[![rank](https://img.shields.io/badge/rank-pending-555555)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205&utm_content=rank)
-[![reward](https://img.shields.io/badge/reward-%24100%20USDC-2ea44f)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205&utm_content=reward)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/YMWD-Pixel/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/YMWD-Pixel/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A one-page newspaper front page, *The World Today*, summing up the world
 news of **Saturday, 5 December 2026** in a single 1024×1024 image,
